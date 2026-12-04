@@ -17,4 +17,4 @@ Mon budget de tokens est limité. Autorisation permanente d'utiliser des sous-ag
 - **Me dire quand compacter** : à la fin d'une phase, quand l'essentiel est dans les rapports, me proposer de lancer `/compact`.
 
 # Machines virtuelles
-Éviter d'utiliser des VM (Cowork, exécution de code dans une VM, sandbox virtualisée du Claude desktop, Docker/Lima/UTM, etc.) : elles prennent ~10 Go de disque. Ne jamais en lancer sans me le demander explicitement, et seulement quand c'est vraiment nécessaire ou nettement bénéfique.
+INTERDIT sans demande très explicite de ma part : n'utiliser aucune VM (Cowork, mode agent local / `local-agent-mode`, exécution de code dans une VM, sandbox virtualisée du Claude desktop, Docker/Lima/UTM, etc.). Elles prennent ~10 Go de disque (`~/Library/Application Support/Claude/vm_bundles`, 11 Go, supprimé le 2026-12-04 pour la 2e fois). Ne jamais en lancer, en installer ou en télécharger de toi-même, même si ce serait « nettement bénéfique » : propose-le et attends que je dise explicitement oui pour cette tâche précise. Une autorisation ne vaut que pour la tâche où je l'ai donnée.
