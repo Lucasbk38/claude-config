@@ -11,10 +11,6 @@
     "command": "sh ~/.claude/statusline/statusline.sh",
     "refreshInterval": 2
   },
-  "subagentStatusLine": {
-    "type": "command",
-    "command": "sh ~/.claude/statusline/subagent.sh"
-  },
   "enabledPlugins": {
     "frontend-design@claude-plugins-official": true,
     "cc-plugin-you-should-know@builtin": true,
@@ -103,6 +99,15 @@
             "timeout": 10
           }
         ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ~/.claude/wiki/bin/state.sh",
+            "timeout": 10
+          }
+        ]
       }
     ],
     "Stop": [
@@ -123,6 +128,15 @@
             "timeout": 10
           }
         ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ~/.claude/wiki/bin/state.sh",
+            "timeout": 10
+          }
+        ]
       }
     ],
     "PostToolUse": [
@@ -132,6 +146,15 @@
           {
             "type": "command",
             "command": "sh ~/.claude/wiki/bin/wait.sh",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ~/.claude/wiki/bin/state.sh",
             "timeout": 10
           }
         ]
@@ -146,8 +169,65 @@
             "timeout": 10
           }
         ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ~/.claude/wiki/bin/state.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ~/.claude/wiki/bin/state.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ~/.claude/wiki/bin/state.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ~/.claude/wiki/bin/state.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ~/.claude/wiki/bin/state.sh",
+            "timeout": 10
+          }
+        ]
       }
     ]
   },
-  "remoteControlAtStartup": true
+  "remoteControlAtStartup": true,
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  }
 }
